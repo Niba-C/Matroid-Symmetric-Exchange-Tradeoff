@@ -1,0 +1,311 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbb F}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\id}{\mathrm I}
+\newcommand{\ee}{\mathbf e}
+\title{An all-characteristic tradeoff for multiple symmetric exchange}
+\author{Shaohang Ni}
+\date{December 2026\\[2mm]\small AI-assisted research preprint}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend the ordinary existence conclusion of Oki--Schwarcz's two-class exchange tradeoff to matroids represented over arbitrary fields. The construction is deterministic with polynomially many field operations and also gives an all-characteristic version of their exchange alternative. The main ingredients are the equal-aggregate mixed-count theorem from the companion note, a homogeneous determinant identity, and maximum nonsingular principal Gram subsets. The latter can be computed by ordinary weighted matroid intersection. No claim is made about obtaining the resulting basis pairs by sequences of single-element symmetric exchanges.
+\end{abstract}
+
+\section{Statements and scope}
+
+For bases \(A,B\) of a matroid, an exchange pair \((U,V)\), with
+\(U\subseteq A\setminus B\), \(V\subseteq B\setminus A\), is called
+\emph{admissible} if \((A\setminus U)\cup V\) and
+\((B\setminus V)\cup U\) are both bases. In particular,
+\(|U|=|V|\).
+
+\begin{theorem}[Two-class tradeoff]\label{thm:tradeoff}
+Let \(M\) be a matroid representable over an arbitrary field \(\F\), and let
+\(A,B\) be bases. Let \(X\subseteq A\setminus B\), and let
+\((Y_1,Y_2)\) partition \(B\setminus A\). Put \(x=|X|\).
+For \(t=1,2\), choose an integer \(p_t\) satisfying
+\[
+ 0\le p_t\le\max\{x-|Y_t|,0\}.
+\]
+Then there are admissible pairs \((U_t,V_t)\), for \(t=1,2\), such that
+\[
+ U_t\subseteq X,\qquad |V_t\cap Y_{3-t}|=p_t,
+ \qquad |V_1\cap Y_1|+|V_2\cap Y_2|\ge x.
+\]
+For an explicit matrix representation, the pairs can be found deterministically using a polynomial number of field operations.
+\end{theorem}
+
+This is the ordinary endpoint statement of \cite[Theorem 1.12]{oki-v3}, with its characteristic restriction removed, and the deterministic analogue of their construction in \cite[Theorem 1.14]{oki-v3}. In their statement, nonzero quotas require characteristic zero, and the characteristic-zero result also includes reachability by single-element exchanges. That reachability conclusion is not part of Theorem~\ref{thm:tradeoff}.
+
+\begin{corollary}[Exchange alternative]\label{cor:alternative}
+Under the same hypotheses on \(M,A,B,X,Y_1,Y_2\), for every integer \(p\ge0\) there is an admissible pair with \(U\subseteq X\) and either
+\[
+ \begin{aligned}
+ &V\subseteq Y_1,\qquad |U|+p\ge |X|+1,\quad\text{or}\\
+ &|V\cap Y_2|=p.
+ \end{aligned}
+\]
+The pair admits the same deterministic field-operation construction.
+\end{corollary}
+The additive inequality in the first alternative is equivalent to
+\(|U|\ge |X|-p+1\). This is the ordinary all-characteristic form of
+\cite[Theorem 6.16]{oki-v3}.
+
+We use the following result from the companion note \cite{mixed}. Given two disjoint finite sets of labelled column--row pairs in dimension \(r\), with equal nonsingular rank-one aggregates
+\[
+ \sum_{j\in C}c_j a_jb_j=\sum_{j\in D}c_j a_jb_j=N,
+ \qquad\det N\ne0,
+\]
+there is, for each \(0\le k\le r\), a set of \(r\) labels comprising bases of both the column and the row spaces and using exactly \(k\) labels from \(C\). The coefficients may be arbitrary field scalars, including negative or zero scalars. The theorem and its proof are independent of the characteristic. We call such a set a \emph{paired basis}.
+
+\section{The two complementary aggregates}
+
+Contract the common labels \(A\cap B\) and restrict to the remaining union. This preserves the exchange conditions, and the minor is represented over the same field. Thus we may assume that \(A,B\) are disjoint bases of size \(n\).
+
+Use \(A\) as the coordinate basis, and write \(K\) for the invertible matrix of \(B\)-columns in those coordinates. Put
+\[
+ P=K[X,B],\qquad Q=K^{-1}[B,X],\qquad PQ=\id_x.
+\]
+For \(U\subseteq X\), \(V\subseteq B\) of equal size, the pair
+\((U,V)\) is admissible exactly when both selected minors
+\(P[U,V]\) and \(Q[V,U]\) are nonsingular. Indeed, they are the determinant conditions for replacing columns of the two coordinate bases, respectively.
+
+Write \(P_Y=P[:,Y]\), \(Q_Y=Q[Y,:]\), and define
+\[
+ Z_t=P_{Y_t}Q_{Y_t},\qquad G_t=Q_{Y_t}P_{Y_t},\qquad
+ Z_1+Z_2=\id_x.
+\]
+For \(t=1,2\), let \(a_t\) be the maximum size of a subset
+\(S\subseteq Y_t\) for which
+\[
+ \det(Q_SP_S)\ne0.
+\]
+The empty set is allowed, so each maximum exists. The factorization of the Gram matrix gives
+\(a_t\le\min\{x,|Y_t|\}\).
+
+\begin{lemma}[Principal-size tradeoff]\label{lem:degree}
+The maxima satisfy \(a_1+a_2\ge x\).
+\end{lemma}
+
+\begin{proof}
+We use two determinant identities, valid over any commutative ring.
+For rectangular matrices \(L,R\) of sizes \(d\times m\) and \(m\times d\), respectively, and scalars \(u,v\), the homogeneous identity is
+\begin{equation}
+ u^m\det(u\id_d+vLR)
+ =u^d\det(u\id_m+vRL).
+ \label{eq:sylvester}
+\end{equation}
+To prove it, take the two block matrices
+\[
+ M=\begin{pmatrix}u\id_d&-vL\\R&\id_m\end{pmatrix},
+ \qquad
+ N=\begin{pmatrix}\id_d&-vL\\R&u\id_m\end{pmatrix}.
+\]
+Multiply the last \(m\) columns of \(M\) by \(u\), or the first
+\(d\) rows of \(N\) by \(u\), to obtain the same matrix.
+The determinants of \(M\) and \(N\), using the respective identity corner for a Schur complement, are exactly the two determinants in \eqref{eq:sylvester}. This proof does not invert \(u\).
+
+For a square matrix \(H\) indexed by a set of size \(m\), multilinearity and expansion at the selected identity columns give
+\begin{equation}
+ \det(u\id_m+vH)
+  =\sum_S u^{m-|S|}v^{|S|}\det H[S,S],
+ \label{eq:principal}
+\end{equation}
+where the sum is over all index subsets, and the empty principal determinant is one. In particular, if every principal minor of size greater than \(a\) vanishes, the left-hand side is divisible by \(u^{m-a}\).
+
+Apply these identities in \(\F[z]\). Put
+\(m_1=|Y_1|\), \(u=1+z\), and \(v=-z\).
+As \(Z_2=\id_x-Z_1\), equation~\eqref{eq:sylvester} gives
+\[
+ (1+z)^{m_1}\det(\id_x+zZ_2)
+ =(1+z)^x\det((1+z)\id_{m_1}-zG_1).
+\]
+By the definition of \(a_1\) and \eqref{eq:principal}, the right-hand side is divisible by \((1+z)^{x+m_1-a_1}\).
+The left-hand side is nonzero because its constant coefficient is one. Taking degrees yields
+\[
+ \deg\det(\id_x+zZ_2)\ge x-a_1.
+\]
+On the other hand, \eqref{eq:sylvester} with \(u=1,v=z\), and then
+\eqref{eq:principal}, show
+\[
+ \deg\det(\id_x+zZ_2)
+ =\deg\det(\id_{|Y_2|}+zG_2)\le a_2.
+\]
+Hence \(a_1+a_2\ge x\). The argument is valid in every characteristic, including when principal determinant coefficients cancel.
+\end{proof}
+
+\section{From protected labels to an exact quota}
+
+\begin{lemma}[Protected labels]\label{lem:quota}
+Fix \(t\in\{1,2\}\). For every integer \(0\le p\le x-a_t\), there is an admissible pair \((U,V)\) with
+\[
+ U\subseteq X,\qquad |V\cap Y_{3-t}|=p,\qquad
+ |V\cap Y_t|\ge a_t.
+\]
+\end{lemma}
+
+\begin{proof}
+Choose a maximum-size nonsingular principal Gram subset
+\(S\subseteq Y_t\), and put \(a=|S|=a_t\).
+Simultaneously contract its columns and rows. Concretely, choose a surjection
+\[
+ H:\F^x\to\F^{x-a},\qquad \ker H=\operatorname{im}P_S,
+\]
+and an injection
+\[
+ J:\F^{x-a}\to\F^x,\qquad \operatorname{im} J=\ker Q_S.
+\]
+The nonsingularity of \(G_S=Q_SP_S\) implies that the two indicated spaces are complementary, hence \(HJ\) is nonsingular. Replacing \(H\) by \((HJ)^{-1}H\), we may assume \(HJ=\id_{x-a}\). The resulting projection is
+\[
+ JH=\id_x-P_SG_S^{-1}Q_S.
+\]
+Let \(P'=HP\), \(Q'=QJ\). Then \(P'Q'=\id_{x-a}\), and the labels of \(S\) vanish in the contracted factors.
+
+Put \(W=Y_t\setminus S\).
+For any nonempty subset \(T\subseteq W\), the residual principal Gram matrix \(Q'_TP'_T=Q_TJHP_T\) is the Schur complement of \(G_S\) in the original Gram on \(S\cup T\). Thus
+\[
+ \det(Q'_TP'_T)=0,
+\]
+since otherwise \(S\cup T\) would be a larger nonsingular principal subset.
+
+Consequently the directed support graph of \(Q'_W P'_W\) has no directed cycle. Indeed, a shortest directed cycle is chordless and gives a nonsingular principal Gram matrix, a contradiction. A matrix on a finite acyclic support graph is nilpotent: a nonzero entry of its \(m\)-th power gives a directed walk of length \(m\), impossible once \(m\) is the number of vertices. It follows that the residual aggregate
+\[
+ N=P'_WQ'_W
+\]
+is nilpotent as well, since
+\((P'_WQ'_W)^{m+1}=P'_W(Q'_WP'_W)^mQ'_W\).
+Therefore the aggregate of the opposite labels is the nonsingular matrix
+\[
+ P'_{Y_{3-t}}Q'_{Y_{3-t}}=\id_{x-a}-N.
+\]
+The argument includes the empty residual or protected set cases.
+
+Adjoin a distinct dummy label for each of the \(x\) coordinate axes before contraction, with column \(\ee_i\) and row \(\ee_i^*\).
+Their contracted aggregate equals \(HJ=\id_{x-a}\).
+The opposite labels \(Y_{3-t}\) and the disjoint collection consisting of the dummies and \(W\), with the rows of \(W\) negated, thus give two equal nonsingular aggregates:
+\[
+ \sum_{j\in Y_{3-t}}a'_j b'_j
+ =\sum_{i\text{ dummy}}a'_i b'_i
+  -\sum_{j\in W}a'_j b'_j
+ =\id_{x-a}-N.
+\]
+Apply the companion mixed-count theorem with quota \(p\) in the first family. Its dimension condition is precisely \(p\le x-a\). Negating rows has no effect on paired basis feasibility.
+
+The residual paired basis lifts by adjoining all fixed labels \(S\); this follows from basis extension in each of the column and row quotient spaces. We get a paired full basis of the augmented original factors \([P\mid\id_x]\) and \([Q;\id_x]\). Let \(V\) be its real labels, and let \(U\) be the coordinates whose dummy label is absent. Expansion at the selected identity columns and rows gives the two nonsingular minors
+\(P[U,V]\), \(Q[V,U]\), with \(|U|=|V|\).
+The pair is admissible, it contains \(S\) in its protected donor set, and it has exactly the prescribed \(p\) opposite labels.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:tradeoff}]
+Since \(a_t\le\min\{x,|Y_t|\}\), the assumed quotas satisfy
+\(p_t\le x-a_t\): when \(|Y_t|\ge x\) the quota is zero, and otherwise
+\(p_t\le x-|Y_t|\le x-a_t\).
+Lemma~\ref{lem:quota} yields the two admissible pairs with
+\(|V_t\cap Y_t|\ge a_t\). Lemma~\ref{lem:degree} gives their required sum.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:alternative}]
+If \(p\le x-a_1\), use Lemma~\ref{lem:quota} with \(t=1\)
+and quota \(p\). Otherwise apply it with quota zero. The resulting pair
+has \(V\subseteq Y_1\) and \(|U|=|V|\ge a_1\); integrality of
+\(p>x-a_1\) gives \(|U|+p\ge x+1\), as desired.
+\end{proof}
+
+\section{Deterministic construction}
+
+The only new optimization beyond the companion algorithm is a
+\emph{maximum-cardinality} nonsingular principal subset, not merely an
+inclusion-maximal one. For each Gram matrix \(G_t\) of size \(m\),
+form the \(2m\) distinctly tagged columns of \([\id_m\mid G_t]\).
+Take the intersection of their represented linear matroid and the
+partition matroid with capacity one on each pair of corresponding
+identity and Gram columns.
+
+A common basis of size \(m\) chooses exactly one column from each pair.
+If \(S\) is the set of chosen Gram columns, expansion at the chosen
+identity columns shows that the common basis exists exactly when
+\(G_t[S,S]\) is nonsingular. Give Gram columns weight one and identity
+columns weight zero. There is always a common basis (all identity
+columns), so maximizing the weight among common bases of size \(m\)
+returns \(a_t\) and a maximizing subset. This is ordinary weighted
+matroid intersection \cite{frank}, solvable deterministically in
+polynomial oracle time. The represented independence oracle is Gaussian
+elimination. The optimization seeks maximum weight, not a prescribed
+exact weight in an arbitrary pair of matroids.
+
+With the protected sets fixed, all quotient maps, normalizations and
+Gram calculations use polynomially many field operations. Apply the
+companion deterministic mixed-count algorithm \cite{mixed} to each
+signed residual decomposition. Its short-cycle contractions reduce the
+dimension and quota, and its path-growing branch tests individual
+incoming labels using ordinary donor-coordinate augmentation. Both
+branches perform polynomially many Gaussian eliminations and directed
+graph searches. Lifting and reading the selected dummy axes give
+exactly the pairs in the theorem and corollary. In particular the
+construction gives the endpoint output required by
+\cite[Theorem 1.14]{oki-v3} without randomization or a characteristic
+assumption.
+
+\section{Verification and attribution}
+
+The mathematical statements here concern explicitly represented
+matroids and ordinary exchange endpoints. The proof does not establish
+the abstract-matroid or arbitrary-valuated versions, the general
+exact-weight/multipart exchange problem, or serial symmetric
+reconfiguration. The running-time discussion is an ordinary
+field-operation argument, not an independently formalized complexity
+analysis.
+
+The native aggregate build completed 4,109 jobs. The named export of ten target declarations was independently checked by nanoda (22,979 declarations with no typechecker errors, one non-semantic pretty-printer diagnostic) and con-ron in verified mode (21,680 declarations accepted). Both processes exited successfully. All named statements use only the standard axioms of Lean. The main endpoint declarations in the \texttt{MixedExchange} namespace are:
+\begin{itemize}
+\item \path{literal_count_tradeoff};
+\item \path{literal_overlap_count_tradeoff};
+\item \path{literal_protected_or_quota};
+\item \path{literal_overlap_protected_or_quota}.
+\end{itemize}
+The determinant and quota argument has been implemented in Lean~4 with
+mathlib as an additive extension of the companion mixed-count
+formalization. The accompanying verification record gives the exact
+declarations and checker results.
+
+\paragraph{Acknowledgments and AI disclosure.}
+Shaohang Ni initiated and coordinated the research project. Proof
+development, independent mathematical audits, Lean implementation,
+and manuscript preparation used OpenAI's ChatGPT Dot (nicknamed
+Seed) and GPT-6.2 Astra research agents. A separate GPT-6.3 Astra mathematical and formal-statement review accepted the frozen proof. This preprint is supplied
+for independent human mathematical review; it does not claim such
+review has already been completed, or claim priority beyond the
+precise comparison to the cited results.
+
+\begin{thebibliography}{9}
+\bibitem{oki-v3}
+T.~Oki and T.~Schwarcz.
+\newblock Generalizing the multiple exchange property for matroid bases.
+\newblock arXiv:2511.16021v3, July 2026.
+\newblock \url{https://arxiv.org/abs/2511.16021v3}.
+
+\bibitem{frank}
+A.~Frank.
+\newblock A weighted matroid intersection algorithm.
+\newblock \emph{Journal of Algorithms}, 2(4):328--336, 1981.
+\newblock \url{https://doi.org/10.1016/0196-6774(81)90032-8}.
+
+\bibitem{mixed}
+S.~Ni.
+\newblock Characteristic-free exact symmetric exchanges via mixed rank-one bases.
+\newblock Companion research preprint and Lean formalization, December 2026.
+\newblock \url{https://github.com/Niba-C/Matroid-Exact-Quota-Exchange}.
+\end{thebibliography}
+\end{document}
+

@@ -1,0 +1,2 @@
+# Third-party material
+The Lean module `ExactExchange/CauchyBinet.lean`, when present in the exact closure, contains the source attribution and Apache 2.0 notice for Samuel Schlesinger's CslibFrontier Cauchy–Binet proof at the pinned commit identified in the file. The package includes the Apache 2.0 license text. Mathlib and Lean dependencies are not bundled; they are fetched at the pinned versions. Other local baseline modules are reused from the author's earlier AI-assisted exchange project.

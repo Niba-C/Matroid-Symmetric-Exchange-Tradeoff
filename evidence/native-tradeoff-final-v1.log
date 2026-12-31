@@ -1,0 +1,1251 @@
+⚠ [3615/4025] Replayed MixedExchange.MaxGram
+warning: MixedExchange/MaxGram.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/MaxGram.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/MaxGram.lean: imports `Mathlib.LinearAlgebra.Matrix.SchurComplement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/MaxGram.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/MaxGram.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/MaxGram.lean:19:0: automatically included section variable(s) unused in theorem `MixedExchange.principalGram_eq`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/MaxGram.lean:24:0: automatically included section variable(s) unused in theorem `MixedExchange.principalGram_empty`:
+  [DecidableEq R]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/MaxGram.lean:77:0: automatically included section variable(s) unused in theorem `MixedExchange.principalGram_union_blocks`:
+  [DecidableEq R]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/MaxGram.lean:107:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: MixedExchange/MaxGram.lean:127:0: 'MixedExchange.exists_max_principalGram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/MaxGram.lean:128:0: 'MixedExchange.principalGram_union_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3616/4025] Ran MixedExchange.MaxGram:irArts
+warning: MixedExchange/MaxGram.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/MaxGram.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/MaxGram.lean: imports `Mathlib.LinearAlgebra.Matrix.SchurComplement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/MaxGram.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/MaxGram.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3617/4025] Replayed MixedExchange.NoShortCycle
+warning: MixedExchange/NoShortCycle.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/NoShortCycle.lean: imports `Mathlib.Data.Fin.Embedding` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/NoShortCycle.lean:70:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MixedExchange/NoShortCycle.lean:54:0: automatically included section variable(s) unused in theorem `MixedExchange.closed_gram_walk_of_repeat`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/NoShortCycle.lean:82:0: automatically included section variable(s) unused in theorem `MixedExchange.closed_gram_walk_of_chord`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/NoShortCycle.lean:206:0: 'MixedExchange.no_short_closed_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3618/4025] Ran MixedExchange.NoShortCycle:irArts
+warning: MixedExchange/NoShortCycle.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/NoShortCycle.lean: imports `Mathlib.Data.Fin.Embedding` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3619/4025] Replayed MixedExchange.Nilpotent
+warning: MixedExchange/Nilpotent.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Nilpotent.lean: imports `Mathlib.RingTheory.Nilpotent.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Nilpotent.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Nilpotent.lean:52:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MixedExchange/Nilpotent.lean:52:34: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MixedExchange/Nilpotent.lean:59:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MixedExchange/Nilpotent.lean:59:34: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MixedExchange/Nilpotent.lean:24:12: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: MixedExchange/Nilpotent.lean:123:0: 'MixedExchange.nilpotent_of_no_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/Nilpotent.lean:124:0: 'MixedExchange.one_sub_rect_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3620/4025] Ran MixedExchange.Nilpotent:irArts
+warning: MixedExchange/Nilpotent.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Nilpotent.lean: imports `Mathlib.RingTheory.Nilpotent.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Nilpotent.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3809/4025] Replayed MixedExchange.Core
+warning: MixedExchange/Core.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Core.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Core.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Core.lean:20:0: automatically included section variable(s) unused in theorem `MixedExchange.paired_card`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Core.lean:32:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: MixedExchange/Core.lean:25:0: automatically included section variable(s) unused in theorem `MixedExchange.paired_column`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Core.lean:45:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: MixedExchange/Core.lean:38:0: automatically included section variable(s) unused in theorem `MixedExchange.paired_row`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Core.lean:51:0: automatically included section variable(s) unused in theorem `MixedExchange.aggregate_apply`:
+  [Fintype R]
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Core.lean:81:0: automatically included section variable(s) unused in theorem `MixedExchange.aggregate_transport`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3810/4025] Ran MixedExchange.Core:irArts
+warning: MixedExchange/Core.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Core.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Core.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3811/4025] Replayed MixedExchange.NilpotentSubset
+info: MixedExchange/NilpotentSubset.lean:63:0: 'MixedExchange.nilpotent_submatrix_of_no_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/NilpotentSubset.lean:64:0: 'MixedExchange.one_sub_aggregate_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3813/4025] Replayed MixedExchange.ContractionBase
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.FiniteDimensional.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.Dimension.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.Dimension.Free` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.Quotient.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ContractionBase.lean:28:0: automatically included section variable(s) unused in theorem `MixedExchange.exists_contraction_of_linear`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionBase.lean:100:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.left_annihilates`:
+  [DecidableEq R]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionBase.lean:107:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.right_annihilates`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionBase.lean:123:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.aggregate_residual`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3814/4025] Ran MixedExchange.ContractionBase:irArts
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.FiniteDimensional.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.Dimension.Constructions` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.Dimension.Free` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ContractionBase.lean: imports `Mathlib.LinearAlgebra.Quotient.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3815/4025] Replayed MixedExchange.ContractionLift
+warning: MixedExchange/ContractionLift.lean:10:0: automatically included section variable(s) unused in theorem `MixedExchange.paired_col_injective_of_range`:
+  [Fintype J]
+  [DecidableEq J]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionLift.lean:29:0: automatically included section variable(s) unused in theorem `MixedExchange.paired_row_surjective_of_range`:
+  [Fintype J]
+  [DecidableEq J]
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionLift.lean:48:0: automatically included section variable(s) unused in theorem `MixedExchange.paired_row_injective_of_cover`:
+  [Fintype J]
+  [DecidableEq J]
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionLift.lean:90:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.combine_apply_left`:
+  [Fintype J]
+  [DecidableEq J]
+  [Fintype R']
+  [DecidableEq R']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] [Fintype R'] [DecidableEq R'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionLift.lean:92:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.combine_apply_right`:
+  [Fintype J]
+  [DecidableEq J]
+  [Fintype R']
+  [DecidableEq R']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] [Fintype R'] [DecidableEq R'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionLift.lean:95:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.combine_cover`:
+  [Fintype J]
+  [DecidableEq R']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq R'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionLift.lean:114:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.card_le`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionLift.lean:120:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.left_split`:
+  [Fintype R]
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+  [DecidableEq R']
+  C
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] [Fintype J] [DecidableEq J] [DecidableEq R'] C in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionLift.lean:127:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.left_residual_submatrix`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionLift.lean:131:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.right_residual_submatrix`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3817/4025] Replayed MixedExchange.ContractionGram
+warning: MixedExchange/ContractionGram.lean:10:0: automatically included section variable(s) unused in theorem `MixedExchange.gram_linear`:
+  [DecidableEq R]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionGram.lean:33:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.gram_nonsingular`:
+  [DecidableEq R]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ContractionGram.lean:103:0: automatically included section variable(s) unused in theorem `MixedExchange.Contraction.kernel_line_of_intersection`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3819/4025] Replayed MixedExchange.ResidualMax
+warning: MixedExchange/ResidualMax.lean:65:0: automatically included section variable(s) unused in theorem `MixedExchange.paired_remove_left`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/ResidualMax.lean:79:0: 'MixedExchange.residual_no_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/ResidualMax.lean:80:0: 'MixedExchange.paired_remove_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3821/4025] Replayed MixedExchange.Frame
+warning: MixedExchange/Frame.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Frame.lean:16:8: automatically included section variable(s) unused in theorem `MixedExchange.mem_realLabels_inl`:
+  [Fintype R]
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Frame.lean:18:35: This simp argument is unused:
+  Finset.mem_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [realLabels, realEmbedding]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MixedExchange/Frame.lean:20:8: automatically included section variable(s) unused in theorem `MixedExchange.not_mem_realLabels_inr`:
+  [Fintype R]
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Frame.lean:24:8: automatically included section variable(s) unused in theorem `MixedExchange.mem_dummyLabels_inr`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Frame.lean:26:37: This simp argument is unused:
+  Finset.mem_map
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dummyLabels, dummyEmbedding]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MixedExchange/Frame.lean:28:8: automatically included section variable(s) unused in theorem `MixedExchange.not_mem_dummyLabels_inl`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Frame.lean:32:8: automatically included section variable(s) unused in theorem `MixedExchange.card_realLabels`:
+  [Fintype R]
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Frame.lean:83:8: automatically included section variable(s) unused in theorem `MixedExchange.augmentedA_real`:
+  [Fintype R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Frame.lean:85:8: automatically included section variable(s) unused in theorem `MixedExchange.augmentedA_dummy`:
+  [Fintype R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Frame.lean:87:8: automatically included section variable(s) unused in theorem `MixedExchange.augmentedB_real`:
+  [Fintype R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Frame.lean:89:8: automatically included section variable(s) unused in theorem `MixedExchange.augmentedB_dummy`:
+  [Fintype R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Frame.lean:116:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MixedExchange/Frame.lean:127:0: automatically included section variable(s) unused in theorem `MixedExchange.flipRows_submatrix_det_iff`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/Frame.lean:155:0: 'MixedExchange.aggregate_dummyLabels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/Frame.lean:156:0: 'MixedExchange.paired_flipRows_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3822/4025] Ran MixedExchange.Frame:irArts
+warning: MixedExchange/Frame.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3823/4025] Replayed MixedExchange.ProtectedPrep
+warning: MixedExchange/ProtectedPrep.lean:68:0: automatically included section variable(s) unused in theorem `MixedExchange.rank_bound_of_residual`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/ProtectedPrep.lean:87:0: 'MixedExchange.normalized_residual_aggregates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/ProtectedPrep.lean:88:0: 'MixedExchange.rank_bound_of_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3983/4025] Replayed MixedExchange.Invariant
+warning: MixedExchange/Invariant.lean: imports `Mathlib.LinearAlgebra.Matrix.ToLin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Invariant.lean: imports `Mathlib.LinearAlgebra.FiniteDimensional.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Invariant.lean: imports `Mathlib.LinearAlgebra.Span.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Invariant.lean:22:8: automatically included section variable(s) unused in theorem `MixedExchange.mem_coordSupport`:
+  [Fintype R]
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Invariant.lean:45:0: automatically included section variable(s) unused in theorem `MixedExchange.map_eq_of_trivial_kernel`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Invariant.lean:67:0: automatically included section variable(s) unused in theorem `MixedExchange.exists_preimage_of_map_eq`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Invariant.lean:94:0: automatically included section variable(s) unused in theorem `MixedExchange.map_iSup_eq_of_each`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/Invariant.lean:103:0: 'MixedExchange.map_eq_of_trivial_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/Invariant.lean:104:0: 'MixedExchange.trivial_kernel_of_map_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/Invariant.lean:105:0: 'MixedExchange.map_iSup_eq_of_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3984/4025] Ran MixedExchange.Invariant:irArts
+warning: MixedExchange/Invariant.lean: imports `Mathlib.LinearAlgebra.Matrix.ToLin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Invariant.lean: imports `Mathlib.LinearAlgebra.FiniteDimensional.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Invariant.lean: imports `Mathlib.LinearAlgebra.Span.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3985/4025] Replayed MixedExchange.IncomingCut
+warning: MixedExchange/IncomingCut.lean:17:28: This simp argument is unused:
+  Finset.mul_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.sum_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MixedExchange/IncomingCut.lean:25:0: automatically included section variable(s) unused in theorem `MixedExchange.dot_mulVec_row`:
+  [DecidableEq R]
+  [Fintype J]
+  [DecidableEq J]
+  [DecidableEq R']
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] [DecidableEq J] [DecidableEq R'] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/IncomingCut.lean:118:0: 'MixedExchange.incoming_cut_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3987/4025] Replayed ExactExchange.Reach
+warning: ExactExchange/Reach.lean: imports `Mathlib.Data.Nat.Find` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/Reach.lean: imports `Mathlib.Data.Fin.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/Reach.lean:67:8: Unused tactic linter: `change f (Fin.last (n + 1)) = v` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: ExactExchange/Reach.lean:151:0: 'MatroidGap.levelPath_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/Reach.lean:152:0: 'MatroidGap.shortestPath_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3988/4025] Ran ExactExchange.Reach:irArts
+warning: ExactExchange/Reach.lean: imports `Mathlib.Data.Nat.Find` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/Reach.lean: imports `Mathlib.Data.Fin.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3989/4025] Replayed ExactExchange.Normalized
+warning: ExactExchange/Normalized.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/Normalized.lean:60:0: automatically included section variable(s) unused in theorem `MatroidGap.chosenPath_exists`:
+  [DecidableEq R]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/Normalized.lean:101:0: automatically included section variable(s) unused in theorem `MatroidGap.ChosenPath.nextDonor_of_lt`:
+  [DecidableEq R]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/Normalized.lean:106:8: automatically included section variable(s) unused in theorem `MatroidGap.ChosenPath.nextDonor_last`:
+  [DecidableEq R]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/Normalized.lean:110:0: automatically included section variable(s) unused in theorem `MatroidGap.ChosenPath.nextDonor_injective`:
+  [DecidableEq R]
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/Normalized.lean:148:8: automatically included section variable(s) unused in theorem `MatroidGap.ChosenPath.pathEquiv_inl`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/Normalized.lean:152:8: automatically included section variable(s) unused in theorem `MatroidGap.ChosenPath.pathEquiv_inr`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/Normalized.lean:236:12: This simp argument is unused:
+  hi
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ExactExchange/Normalized.lean:249:0: 'MatroidGap.chosenPath_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/Normalized.lean:250:0: 'MatroidGap.ChosenPath.pathBasis_oneExternal' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3990/4025] Ran ExactExchange.Normalized:irArts
+warning: ExactExchange/Normalized.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3991/4025] Replayed ExactExchange.KernelBlock
+warning: ExactExchange/KernelBlock.lean: imports `Mathlib.LinearAlgebra.Matrix.ToLinearEquiv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/KernelBlock.lean: imports `Mathlib.Data.Fin.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/KernelBlock.lean:50:42: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: ExactExchange/KernelBlock.lean:68:32: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: ExactExchange/KernelBlock.lean:74:0: 'MatroidGap.det_ne_zero_of_ordered_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3992/4025] Ran ExactExchange.KernelBlock:irArts
+warning: ExactExchange/KernelBlock.lean: imports `Mathlib.LinearAlgebra.Matrix.ToLinearEquiv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/KernelBlock.lean: imports `Mathlib.Data.Fin.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3993/4025] Replayed ExactExchange.Augment
+info: ExactExchange/Augment.lean:175:0: 'MatroidGap.ChosenPath.a_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/Augment.lean:176:0: 'MatroidGap.ChosenPath.b_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/Augment.lean:177:0: 'MatroidGap.reachable_no_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3995/4025] Replayed SerialFour.NormalizedSeparation
+warning: SerialFour/NormalizedSeparation.lean: imports `Mathlib.Data.Fintype.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: SerialFour/NormalizedSeparation.lean:20:0: automatically included section variable(s) unused in theorem `SerialFour.reached_zero_of_forbidden`:
+  [Fintype N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: SerialFour/NormalizedSeparation.lean:135:0: 'SerialFour.reached_zero_of_forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SerialFour/NormalizedSeparation.lean:136:0: 'SerialFour.normalized_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SerialFour/NormalizedSeparation.lean:137:0: 'SerialFour.normalized_bilateral_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3996/4025] Ran SerialFour.NormalizedSeparation:irArts
+warning: SerialFour/NormalizedSeparation.lean: imports `Mathlib.Data.Fintype.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [3997/4025] Replayed MixedExchange.TightCut
+info: MixedExchange/TightCut.lean:163:0: 'MixedExchange.normalized_tight_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/TightCut.lean:164:0: 'MixedExchange.cut_aggregate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3999/4025] Replayed MixedExchange.DirectedPath
+warning: MixedExchange/DirectedPath.lean:31:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MixedExchange/DirectedPath.lean:42:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MixedExchange/DirectedPath.lean:15:0: automatically included section variable(s) unused in theorem `MixedExchange.directed_path_backward_closed`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/DirectedPath.lean:74:8: automatically included section variable(s) unused in theorem `MixedExchange.prependEmbedding_zero`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/DirectedPath.lean:77:8: automatically included section variable(s) unused in theorem `MixedExchange.prependEmbedding_succ`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/DirectedPath.lean:81:0: automatically included section variable(s) unused in theorem `MixedExchange.prependEmbedding_range`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/DirectedPath.lean:115:29: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at h
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: MixedExchange/DirectedPath.lean:157:0: 'MixedExchange.incoming_annihilates' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4001/4025] Replayed MixedExchange.PathGram
+warning: MixedExchange/PathGram.lean:65:8: automatically included section variable(s) unused in theorem `MixedExchange.pathRangeEquiv_val`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/PathGram.lean:70:0: automatically included section variable(s) unused in theorem `MixedExchange.path_gram_first_annihilated`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/PathGram.lean:79:0: automatically included section variable(s) unused in theorem `MixedExchange.path_gram_image_line`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/PathGram.lean:147:0: 'MixedExchange.path_range_image_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/PathGram.lean:148:0: 'MixedExchange.path_range_first_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4003/4025] Replayed MixedExchange.PathHelpers
+warning: MixedExchange/PathHelpers.lean:24:8: automatically included section variable(s) unused in theorem `MixedExchange.singletonPath_apply`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/PathHelpers.lean:27:0: automatically included section variable(s) unused in theorem `MixedExchange.singletonPath_directed`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/PathHelpers.lean:37:8: automatically included section variable(s) unused in theorem `MixedExchange.singletonPath_range`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/PathHelpers.lean:47:0: automatically included section variable(s) unused in theorem `MixedExchange.path_range_subset`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/PathHelpers.lean:54:8: automatically included section variable(s) unused in theorem `MixedExchange.path_range_card`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/PathHelpers.lean:59:0: 'MixedExchange.NoSmallPrincipal.diag_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4006/4109] Replayed ExactExchange.CauchyBinet
+warning: ExactExchange/CauchyBinet.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/CauchyBinet.lean: imports `Mathlib.Order.Hom.PowersetCard` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/CauchyBinet.lean: imports `Mathlib.LinearAlgebra.ExteriorPower.Basis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4007/4109] Ran ExactExchange.CauchyBinet:irArts
+warning: ExactExchange/CauchyBinet.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/CauchyBinet.lean: imports `Mathlib.Order.Hom.PowersetCard` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/CauchyBinet.lean: imports `Mathlib.LinearAlgebra.ExteriorPower.Basis` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4008/4109] Replayed ExactExchange.CommonMinor
+warning: ExactExchange/CommonMinor.lean:17:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: ExactExchange/CommonMinor.lean:39:0: 'MatroidGap.common_minor_of_det_mul_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4010/4109] Replayed MixedExchange.Normalize
+warning: MixedExchange/Normalize.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/Normalize.lean:20:0: automatically included section variable(s) unused in theorem `MixedExchange.normA_ref`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Normalize.lean:29:0: automatically included section variable(s) unused in theorem `MixedExchange.normB_ref`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Normalize.lean:38:0: automatically included section variable(s) unused in theorem `MixedExchange.normA_block`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Normalize.lean:44:0: automatically included section variable(s) unused in theorem `MixedExchange.normB_block`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Normalize.lean:87:0: automatically included section variable(s) unused in theorem `MixedExchange.paired_of_aggregate_det_ne`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/Normalize.lean:103:0: 'MixedExchange.normA_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/Normalize.lean:104:0: 'MixedExchange.normB_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/Normalize.lean:105:0: 'MixedExchange.paired_norm_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/Normalize.lean:106:0: 'MixedExchange.aggregate_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/Normalize.lean:107:0: 'MixedExchange.aggregate_norm_det_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/Normalize.lean:108:0: 'MixedExchange.paired_of_aggregate_det_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4011/4109] Ran MixedExchange.Normalize:irArts
+warning: MixedExchange/Normalize.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4012/4109] Replayed MixedExchange.Feasible
+warning: MixedExchange/Feasible.lean:10:0: automatically included section variable(s) unused in theorem `MixedExchange.paired_transport_iff`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/Feasible.lean:52:0: automatically included section variable(s) unused in theorem `MixedExchange.feasible_count`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [4014/4109] Replayed MixedExchange.LineExtend
+info: MixedExchange/LineExtend.lean:127:0: 'MixedExchange.feasible_extend_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4016/4109] Replayed MixedExchange.CountOne
+info: MixedExchange/CountOne.lean:95:0: 'MixedExchange.mixed_count_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4018/4109] Replayed MixedExchange.PathGrowth
+info: MixedExchange/PathGrowth.lean:135:0: 'MixedExchange.feasible_path_of_no_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4020/4109] Replayed MixedExchange.Main
+info: MixedExchange/Main.lean:108:0: 'MixedExchange.mixed_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4022/4109] Replayed MixedExchange.TradeoffQuota
+info: MixedExchange/TradeoffQuota.lean:105:0: 'MixedExchange.protected_max_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4024/4109] Replayed MixedExchange.ProtectedMain
+info: MixedExchange/ProtectedMain.lean:111:0: 'MixedExchange.protected_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4026/4109] Replayed MixedExchange.ExtractBase
+warning: MixedExchange/ExtractBase.lean: imports `Mathlib.LinearAlgebra.Matrix.SchurComplement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ExtractBase.lean:30:0: automatically included section variable(s) unused in theorem `MixedExchange.embedding_equiv_of_map_eq`:
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ExtractBase.lean:61:8: automatically included section variable(s) unused in theorem `MixedExchange.mem_realPart`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/ExtractBase.lean:63:8: automatically included section variable(s) unused in theorem `MixedExchange.mem_dummyPart`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/ExtractBase.lean:121:0: 'MixedExchange.det_reindex_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/ExtractBase.lean:122:0: 'MixedExchange.card_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4027/4109] Ran MixedExchange.ExtractBase:irArts
+warning: MixedExchange/ExtractBase.lean: imports `Mathlib.LinearAlgebra.Matrix.SchurComplement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4028/4109] Replayed MixedExchange.ExtractMinor
+warning: MixedExchange/ExtractMinor.lean:106:12: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MixedExchange/ExtractMinor.lean:121:12: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hn]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: MixedExchange/ExtractMinor.lean:132:0: 'MixedExchange.augmented_paired_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4030/4109] Replayed MixedExchange.RectangularRank
+info: MixedExchange/RectangularRank.lean:88:0: 'MixedExchange.rectangular_rank_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4032/4109] Replayed MixedExchange.TradeoffRect
+info: MixedExchange/TradeoffRect.lean:56:0: 'MixedExchange.rectangular_protected_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4034/4109] Replayed MixedExchange.TradeoffSylvester
+warning: MixedExchange/TradeoffSylvester.lean: imports `Mathlib.LinearAlgebra.Matrix.SchurComplement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/TradeoffSylvester.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: MixedExchange/TradeoffSylvester.lean:51:0: 'MixedExchange.det_homogeneous_sylvester' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4035/4109] Ran MixedExchange.TradeoffSylvester:irArts
+warning: MixedExchange/TradeoffSylvester.lean: imports `Mathlib.LinearAlgebra.Matrix.SchurComplement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/TradeoffSylvester.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4064/4109] Replayed MixedExchange.TradeoffPrincipal
+warning: MixedExchange/TradeoffPrincipal.lean: imports `Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/TradeoffPrincipal.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: MixedExchange/TradeoffPrincipal.lean:76:0: 'MixedExchange.det_homogeneous_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/TradeoffPrincipal.lean:77:0: 'MixedExchange.det_homogeneous_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4065/4109] Ran MixedExchange.TradeoffPrincipal:irArts
+warning: MixedExchange/TradeoffPrincipal.lean: imports `Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/TradeoffPrincipal.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4066/4109] Replayed MixedExchange.TradeoffPoly
+warning: MixedExchange/TradeoffPoly.lean: imports `Mathlib.Algebra.Polynomial.Degree.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/TradeoffPoly.lean:15:0: automatically included section variable(s) unused in theorem `MixedExchange.polyMatrix_mul`:
+  [Fintype R]
+  [DecidableEq R]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/TradeoffPoly.lean:20:0: automatically included section variable(s) unused in theorem `MixedExchange.polyMatrix_one_sub`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/TradeoffPoly.lean:23:45: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polyMatrix, hij]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MixedExchange/TradeoffPoly.lean:40:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: MixedExchange/TradeoffPoly.lean:75:0: automatically included section variable(s) unused in theorem `MixedExchange.poly_principal_zero`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/TradeoffPoly.lean:87:0: 'MixedExchange.detPencil_degree_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/TradeoffPoly.lean:88:0: 'MixedExchange.detPencil_mul_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4067/4109] Ran MixedExchange.TradeoffPoly:irArts
+warning: MixedExchange/TradeoffPoly.lean: imports `Mathlib.Algebra.Polynomial.Degree.Operations` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4068/4109] Replayed MixedExchange.TradeoffLower
+warning: MixedExchange/TradeoffLower.lean:26:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [u, add_comm]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+info: MixedExchange/TradeoffLower.lean:40:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: MixedExchange/TradeoffLower.lean:66:0: 'MixedExchange.detPencil_complement_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4070/4109] Replayed MixedExchange.TradeoffDegree
+warning: MixedExchange/TradeoffDegree.lean:14:0: automatically included section variable(s) unused in theorem `MixedExchange.gram_subset_principal_zero`:
+  [DecidableEq R]
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq R] [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/TradeoffDegree.lean:54:38: Variable name `ha2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: MixedExchange/TradeoffDegree.lean:84:0: 'MixedExchange.gram_max_card_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4072/4109] Replayed MixedExchange.TradeoffMain
+info: MixedExchange/TradeoffMain.lean:63:0: 'MixedExchange.rectangular_count_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4074/4109] Replayed MixedExchange.JointRank
+warning: MixedExchange/JointRank.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/JointRank.lean: imports `Mathlib.Data.Fintype.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/JointRank.lean:32:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MixedExchange/JointRank.lean:38:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MixedExchange/JointRank.lean:20:0: automatically included section variable(s) unused in theorem `MixedExchange.joint_mulVec_apply`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/JointRank.lean:62:29: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MixedExchange/JointRank.lean:71:12: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MixedExchange/JointRank.lean:75:12: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MixedExchange/JointRank.lean:87:31: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: MixedExchange/JointRank.lean:116:0: 'MixedExchange.joint_mulVec_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/JointRank.lean:117:0: 'MixedExchange.jointMatrix_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4075/4109] Ran MixedExchange.JointRank:irArts
+warning: MixedExchange/JointRank.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/JointRank.lean: imports `Mathlib.Data.Fintype.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4076/4109] Replayed MixedExchange.RankDrop
+warning: MixedExchange/RankDrop.lean:58:20: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MixedExchange/RankDrop.lean:13:0: automatically included section variable(s) unused in theorem `MixedExchange.restrict_columns_rank_drop`:
+  [Fintype R]
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/RankDrop.lean:70:0: 'MixedExchange.restrict_columns_rank_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4078/4109] Replayed MixedExchange.ComplementCount
+warning: MixedExchange/ComplementCount.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ComplementCount.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: MixedExchange/ComplementCount.lean:52:0: 'MixedExchange.complement_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4079/4109] Ran MixedExchange.ComplementCount:irArts
+warning: MixedExchange/ComplementCount.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedExchange/ComplementCount.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4080/4109] Replayed ExactExchange.ExchangeCore
+warning: ExactExchange/ExchangeCore.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/ExchangeCore.lean: imports `Mathlib.Data.Fintype.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/ExchangeCore.lean:28:8: automatically included section variable(s) unused in theorem `MatroidGap.donorEmbedding_inl`:
+  [Fintype F]
+  [DecidableEq F]
+  [Fintype G]
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] [Fintype G] [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/ExchangeCore.lean:31:8: automatically included section variable(s) unused in theorem `MatroidGap.donorEmbedding_inr`:
+  [Fintype F]
+  [DecidableEq F]
+  [Fintype G]
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq F] [Fintype G] [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/ExchangeCore.lean:46:0: automatically included section variable(s) unused in theorem `MatroidGap.attained_of_injections`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ExactExchange/ExchangeCore.lean:102:0: 'MatroidGap.attained_of_injections' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4081/4109] Ran ExactExchange.ExchangeCore:irArts
+warning: ExactExchange/ExchangeCore.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/ExchangeCore.lean: imports `Mathlib.Data.Fintype.Sum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4082/4109] Replayed ExactExchange.SignatureRank
+warning: ExactExchange/SignatureRank.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/SignatureRank.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/SignatureRank.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/SignatureRank.lean:25:0: automatically included section variable(s) unused in theorem `MatroidGap.signature_block_card_le`:
+  [DecidableEq N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ExactExchange/SignatureRank.lean:126:0: 'MatroidGap.signature_block_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/SignatureRank.lean:127:0: 'MatroidGap.signature_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4083/4109] Ran ExactExchange.SignatureRank:irArts
+warning: ExactExchange/SignatureRank.lean: imports `Mathlib.LinearAlgebra.Matrix.Rank` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/SignatureRank.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/SignatureRank.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [4084/4109] Replayed ExactExchange.NormalizedGap
+info: ExactExchange/NormalizedGap.lean:81:0: 'MatroidGap.normalized_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/NormalizedGap.lean:82:0: 'MatroidGap.normalized_oneExternal' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4086/4109] Replayed ExactExchange.WitnessNormalize
+warning: ExactExchange/WitnessNormalize.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/WitnessNormalize.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/WitnessNormalize.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/WitnessNormalize.lean:46:0: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.a0_unit`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype F]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype F] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/WitnessNormalize.lean:49:0: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.b0_unit`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype F]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype F] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/WitnessNormalize.lean:68:0: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.restricted_identity`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ExactExchange/WitnessNormalize.lean:155:0: 'MatroidGap.WitnessChart.a_wit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/WitnessNormalize.lean:156:0: 'MatroidGap.WitnessChart.b_wit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/WitnessNormalize.lean:157:0: 'MatroidGap.WitnessChart.normalized_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4087/4109] Ran ExactExchange.WitnessNormalize:irArts
+warning: ExactExchange/WitnessNormalize.lean: imports `Mathlib.LinearAlgebra.Matrix.NonsingularInverse` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/WitnessNormalize.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/WitnessNormalize.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4088/4109] Replayed ExactExchange.LiftLabels
+warning: ExactExchange/LiftLabels.lean:21:8: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.goodDecode_inl`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype F]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype F] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/LiftLabels.lean:24:8: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.goodDecode_inr`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype F]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype F] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/LiftLabels.lean:33:0: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.decodeLabel_injective`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype F]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype F] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/LiftLabels.lean:42:0: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.decode_ne_fixed`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype F]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype F] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ExactExchange/LiftLabels.lean:150:0: 'MatroidGap.WitnessChart.liftDonors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/LiftLabels.lean:151:0: 'MatroidGap.WitnessChart.goodSet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/LiftLabels.lean:152:0: 'MatroidGap.WitnessChart.mem_goodSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4090/4109] Replayed ExactExchange.LiftMatrices
+warning: ExactExchange/LiftMatrices.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/LiftMatrices.lean:40:8: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.rawA_donor`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype F]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype F] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/LiftMatrices.lean:44:8: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.rawB_donor`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype F]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype F] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/LiftMatrices.lean:48:8: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.rawA_axis`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype F]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype F] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/LiftMatrices.lean:52:8: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.rawB_axis`:
+  [Fintype I]
+  [DecidableEq I]
+  [Fintype F]
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [Fintype F] [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/LiftMatrices.lean:56:8: automatically included section variable(s) unused in theorem `MatroidGap.WitnessChart.signedA_apply`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ExactExchange/LiftMatrices.lean:154:0: 'MatroidGap.WitnessChart.lifted_augmented_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4091/4109] Ran ExactExchange.LiftMatrices:irArts
+warning: ExactExchange/LiftMatrices.lean: imports `Mathlib.LinearAlgebra.Matrix.Block` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4092/4109] Replayed ExactExchange.LiftActual
+warning: ExactExchange/LiftActual.lean: imports `Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ExactExchange/LiftActual.lean:241:31: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ExactExchange/LiftActual.lean:258:0: 'MatroidGap.WitnessChart.predecessor_of_common' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/LiftActual.lean:259:0: 'MatroidGap.downward_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4093/4109] Ran ExactExchange.LiftActual:irArts
+warning: ExactExchange/LiftActual.lean: imports `Mathlib.LinearAlgebra.Matrix.Charpoly.Coeff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [4094/4109] Replayed ExactExchange.BasisTransition
+warning: ExactExchange/BasisTransition.lean:24:44: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: ExactExchange/BasisTransition.lean:18:8: automatically included section variable(s) unused in theorem `MatroidGap.replaceColumns_selected`:
+  [Fintype J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ExactExchange/BasisTransition.lean:45:32: This simp argument is unused:
+  hn
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hi, M, replaceColumns, hn', Matrix.one_apply, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ExactExchange/BasisTransition.lean:133:0: 'MatroidGap.replaceColumns_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/BasisTransition.lean:134:0: 'MatroidGap.actualAttained_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactExchange/BasisTransition.lean:135:0: 'MatroidGap.actual_downward_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4096/4109] Replayed MixedExchange.HistoricalLiteral
+info: MixedExchange/HistoricalLiteral.lean:159:0: 'MixedExchange.historical_rank_exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4098/4109] Replayed MixedExchange.TradeoffLiteral
+info: MixedExchange/TradeoffLiteral.lean:118:0: 'MixedExchange.tradeoff_exchange_of_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/TradeoffLiteral.lean:119:0: 'MixedExchange.literal_count_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4100/4109] Replayed MixedExchange.OverlapHelpers
+warning: MixedExchange/OverlapHelpers.lean:67:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: MixedExchange/OverlapHelpers.lean:69:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MixedExchange/OverlapHelpers.lean:69:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: MixedExchange/OverlapHelpers.lean:59:27: This simp argument is unused:
+  Matrix.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hC i.val x hxC, hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: MixedExchange/OverlapHelpers.lean:75:0: automatically included section variable(s) unused in theorem `MixedExchange.map_complement_in_subtype`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/OverlapHelpers.lean:99:0: automatically included section variable(s) unused in theorem `MixedExchange.projected_joint_rank_le`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: MixedExchange/OverlapHelpers.lean:123:0: 'MixedExchange.shared_restriction_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/OverlapHelpers.lean:124:0: 'MixedExchange.shared_restriction_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/OverlapHelpers.lean:125:0: 'MixedExchange.map_complement_in_subtype' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/OverlapHelpers.lean:126:0: 'MixedExchange.projected_joint_rank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [4102/4109] Replayed MixedExchange.TradeoffOverlap
+warning: MixedExchange/TradeoffOverlap.lean:10:0: automatically included section variable(s) unused in theorem `MixedExchange.map_inclusion_subset`:
+  [Fintype R]
+  [DecidableEq R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] [DecidableEq R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/TradeoffOverlap.lean:17:0: automatically included section variable(s) unused in theorem `MixedExchange.map_restriction_filter`:
+  [Fintype R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: MixedExchange/TradeoffOverlap.lean:105:4: Unused tactic linter: `change y ∈ Y₁₀ ∪ Y₂₀ ↔ y ∈ Finset.univ` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: MixedExchange/TradeoffOverlap.lean:137:0: 'MixedExchange.literal_overlap_count_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4104/4109] Replayed MixedExchange.TradeoffAlternative
+info: MixedExchange/TradeoffAlternative.lean:72:0: 'MixedExchange.rectangular_protected_or_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExchange/TradeoffAlternative.lean:73:0: 'MixedExchange.literal_protected_or_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4106/4109] Replayed MixedExchange.TradeoffAltOverlap
+info: MixedExchange/TradeoffAltOverlap.lean:69:0: 'MixedExchange.literal_overlap_protected_or_quota' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4108/4109] Built MixedExchange.Tradeoff (2.0s)
+Build completed successfully (4109 jobs).

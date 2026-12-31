@@ -1,0 +1,6 @@
+Checked 22979 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 21680 declarations (--verified)
+Named theorem export and both independent checker subprocesses exited zero.
